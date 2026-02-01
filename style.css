@@ -1,0 +1,88 @@
+body {
+    background-color: rgba(54, 4, 4, 0.89);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    color: white;
+    height: 100px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+
+.main_content {
+    flex: 1;
+    padding-inline: 150px;
+    background-image: url(./img/background-book.jpg);
+    background-size: cover;
+    padding-block: 50px;
+}
+
+.price_and_like {
+    display: flex;
+    justify-content: space-between;
+}
+
+.table_style {
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    width: 100%;
+}
+
+footer {
+    color: white;
+    height: 100px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+footer a {
+    color: white;
+    font-size: 12px;
+}
+
+.makeItScroll {
+    height: 100px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: black rgb(137 78 55);
+}
+
+.inputCommentUser {
+    background-color: rgb(137 78 55);
+}
+
+.inputCommentUser::placeholder {
+    color: rgba(0, 0, 0, 0.575);
+}
+
+.like_button:hover {
+    cursor: pointer;
+    height: 18px;
+}
+
+.like_button {
+    vertical-align: middle;
+}
+
+.send_btn {
+    background-color: rgb(137 78 55);
+}
+
+@media (max-width: 980px) {
+    .main_content {
+        padding-inline: 50px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main_content {
+        padding-inline: 20px;
+    }
+}
